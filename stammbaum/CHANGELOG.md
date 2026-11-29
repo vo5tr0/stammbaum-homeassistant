@@ -1,5 +1,19 @@
 # Änderungen
 
+## 0.1.60
+
+- Adoption, Pflege, Stiefeltern: Eine Person kann neben den leiblichen Eltern ein weiteres Elternpaar bekommen (Personenseite, „Adoptiv- oder Pflegeeltern“). Im Baum hängt dieses Paar links neben den Vorfahren und ist mit einer gepunkteten Linie verbunden, im ganzen Baum ebenso. Die Art lässt sich je Elternpaar umstellen (leiblich, adoptiert, Pflege, Stief).
+- Neues Ereignis „Adoption“ mit Datum, Ort und Quellen.
+- GEDCOM: Import und Export kennen jetzt PEDI (adopted, foster, birth) und das Ereignis ADOP mit Verweis auf die Adoptivfamilie.
+- Wohnorte mit Zeitraum: Beim Ereignis „Wohnort“ (ebenso Beruf, Ausbildung, Militärdienst) gibt es die Felder „Von“ und „Bis“. Eine Person kann beliebig viele Wohnorte haben. Im Zeitstrahl erscheinen sie als Band über die ganze Dauer, auf der Weltkarte als Stationen der Wanderwege. „von 1900 bis 1920“ gilt jetzt als Dauer und nicht mehr als „zwischen 1900 und 1920“; ältere Einträge werden beim Start einmal neu gelesen.
+- Ein Umzug oder eine Einwanderung mit Ort und Datum legt den Wohnort am neuen Ort ab diesem Datum an und beendet den bisherigen. Eine Auswanderung beendet nur den bisherigen Wohnort.
+- GEDCOM: Zeiträume werden als FROM … TO … gelesen und geschrieben (z. B. beim Wohnort RESI).
+- Verknüpfungen lassen sich wieder lösen: Neben Eltern, Kindern und Partnern auf der Personenseite gibt es ein kleines Kreuz. Es entfernt nur die Verknüpfung, die Personen bleiben. Geschwister behalten dabei ihre Eltern.
+
+## 0.1.59
+
+- Karte: In Home Assistant zeigt die Weltkarte wieder die OpenStreetMap-Kacheln. Home Assistant schickt beim Laden der Kacheln keine Herkunftsangabe mit, und OpenStreetMap hat solche Anfragen gesperrt.
+
 ## 0.1.58
 
 - Galerie: Eine Person, die schon ohne Rahmen mit einem Foto verknüpft ist, lässt sich jetzt bei „Wer ist das?“ auswählen. Die Verknüpfung ohne Rahmen wird dabei zur Gesichtsmarkierung.
